@@ -1,0 +1,31 @@
+{
+  "name": "acme/user-discounts",
+  "description": "Reusable Laravel package for user-level discounts",
+  "type": "library",
+  "license": "MIT",
+  "autoload": {
+    "psr-4": {
+      "UserDiscounts\\": "src/"
+    }
+  },
+  "autoload-dev": {
+    "psr-4": {
+      "UserDiscounts\\Tests\\": "tests/"
+    }
+  },
+  "require": {
+    "php": "^7.3|^8.0",
+    "illuminate/support": "^8.0"
+  },
+  "require-dev": {
+    "orchestra/testbench": "^6.20",
+    "phpunit/phpunit": "^9.0"
+  },
+  "extra": {
+    "laravel": {
+      "providers": [
+        "UserDiscounts\\DiscountServiceProvider"
+      ]
+    }
+  }
+}
